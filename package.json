@@ -1,0 +1,33 @@
+{
+  "name": "local-jarvis-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser UI with local HTTP API backed by the full Jarvis assistant (multi-model, tools).",
+  "scripts": {
+    "dev:web": "vite --config vite.config.ts",
+    "dev:api": "cross-env JARVIS_WEB_API=1 tsx scripts/jarvis-api.ts",
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build --config vite.config.ts",
+    "preview": "vite preview --config vite.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.80",
+    "@langchain/ollama": "^0.1.0",
+    "dotenv": "^16.6.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
+}
